@@ -8,6 +8,8 @@
 
 根据需要进行设置，例如简介、入圈的限制等;
 
+![](https://github.com/an-lee/iminxin/blob/master/public/mx-app-settings.png)
+
 # step 3 绑定 Mixin App
 
 ## 3.1 进入 Xin Circle 的绑定设置
@@ -33,7 +35,11 @@
 
 ![](https://developers.mixin.one/api/images/register-app.png)
 
+![](https://github.com/an-lee/iminxin/blob/master/public/bind-mixin-app.png)
+
 一切顺利的话，会提示绑定成功。
+
+![](https://github.com/an-lee/iminxin/raw/master/public/mx-apps.png)
 
 # step 4 预览
 
